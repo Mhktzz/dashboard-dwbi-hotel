@@ -1,0 +1,6 @@
+"kpi_id","kpi_code","kpi_name","perspective","analytics_type","source_dataset","actual_value","target_operator","target_value","unit","kpi_status"
+"1","KPI_01","Tingkat Pembatalan Reservasi (Cancellation Rate)","Customer","Descriptive","hotel_bookings.csv","36.88","<=","25.00","%","Tidak Tercapai"
+"2","KPI_02","Prediksi Risiko Pembatalan Reservasi (Klasifikasi)","Customer","Predictive","hotel_bookings.csv (Data Mining)","31.34","<=","25.00","%","Tidak Tercapai"
+"3","KPI_03","Tingkat Pelanggan Berulang (Repeated Guest Rate)","Customer","Descriptive","hotel_bookings.csv","3.17",">=","8.00","%","Tidak Tercapai"
+"4","KPI_04","Rata-rata Skor Kepuasan Pelanggan (Avg CSAT / Reviewer Score)","Customer","Descriptive","Hotel_Reviews2.json","8.41",">=","8.80","score_10","Tidak Tercapai"
+"5","KPI_05","Rata-rata Durasi Menginap (Average Length of Stay / ALOS)","Customer","Descriptive","hotel_bookings.csv","3.35",">=","3.50","malam","Tidak Tercapai"
